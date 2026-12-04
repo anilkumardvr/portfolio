@@ -41,9 +41,11 @@ export const anilTimeline = [
     websiteUrl: "https://www.ltimindtree.com",
     timelineType: "work",
     title: "Senior DevOps Engineer",
-    techStack: "Angular, TypeScript, C# .NET Core, GKE, AKS, Kubernetes, GitHub Actions, Azure DevOps, Jenkins, ArgoCD, Terraform, Helm, RabbitMQ, ActiveMQ Artemis, Couchbase, MinIO, Memcached, Prometheus, Grafana, Azure Monitor, Log Analytics, Azure Key Vault, Workload Identity, Python, Bash",
+    techStack: "Angular, TypeScript, C# .NET Core, GKE, AKS, Kubernetes, GitHub Actions, Azure DevOps, Jenkins, ArgoCD, Terraform, Helm, RabbitMQ, ActiveMQ Artemis, Couchbase, MinIO, Memcached, Prometheus, Grafana, Azure Monitor, Log Analytics, Azure Key Vault, Workload Identity, Elasticsearch, Velero, Python, Bash",
     summaryPoints: [
       "Build internal web tools for engineering teams alongside platform work: Angular/TypeScript front ends backed by C# .NET Core REST APIs, delivered through the same CI/CD pipelines.",
+      "Built dashboards and deployment portals in Angular and TypeScript with C# .NET Core APIs, giving development teams self-service views of environments, releases and pipeline status.",
+      "Supported application modernization by migrating VM-based workloads to Kubernetes, and implemented backup, restore and disaster recovery with Velero.",
       "Designed and managed GKE (GCP) clusters for containerized applications including node pools, autoscaling, networking, and workload distribution.",
       "Led Kubernetes migration and modernization initiatives deploying enterprise applications and middleware to Azure Kubernetes Service (AKS).",
       "Designed and maintained CI/CD pipelines using GitHub Actions, Jenkins, and Azure DevOps to automate build, test, security scanning, and deployment workflows.",
@@ -59,30 +61,7 @@ export const anilTimeline = [
       "Collaborated with development teams supporting applications built in Node.js, TypeScript, and Golang.",
       "Leveraged AI-assisted engineering tools (GitHub Copilot) to accelerate automation, troubleshooting, and documentation workflows."
     ],
-    dateRange: "April 2026 - Present"
-  },
-  {
-    name: "First National Financial",
-    websiteUrl: "https://www.firstnational.ca",
-    timelineType: "work",
-    title: "DevOps / Cloud Engineer",
-    techStack: "Angular, TypeScript, C# .NET Core, AKS, GKE, Kubernetes, Terraform, Azure, GitHub Actions, Jenkins, ArgoCD, Docker, Helm, Prometheus, Grafana, Azure Monitor, Elasticsearch, Log Analytics, Velero, Python, Bash",
-    summaryPoints: [
-      "Built dashboards and deployment portals in Angular and TypeScript with C# .NET Core APIs, giving development teams self-service views of environments, releases and pipeline status.",
-      "Designed and operated Azure Kubernetes Service (AKS) environments supporting enterprise applications, distributed systems, and data-intensive workloads.",
-      "Worked on monitoring, troubleshooting, and optimizing GKE (GCP) workloads by integrating logging, monitoring, and CI/CD pipelines.",
-      "Created and maintained Infrastructure as Code (IaC) using Terraform with reusable modules for Kubernetes clusters, networking, storage, and identity management.",
-      "Designed, built, and maintained Azure cloud infrastructure supporting enterprise applications and production environments.",
-      "Built reusable CI/CD pipelines and automated deployment workflows using GitHub Actions, Jenkins, and Azure DevOps across multiple application environments.",
-      "Supported application modernization by migrating VM-based workloads to Kubernetes-based environments.",
-      "Implemented monitoring, logging, and alerting solutions using Azure Monitor, Prometheus, Grafana, Elasticsearch, and Log Analytics.",
-      "Implemented backup, restore, and disaster recovery strategies using Velero to improve business continuity.",
-      "Worked with GitOps deployment methodologies using ArgoCD and standardized Helm chart templates.",
-      "Collaborated with development teams supporting applications built in Node.js, TypeScript, and Golang.",
-      "Performed production support, troubleshooting, root cause analysis, and preventive improvements to increase platform stability.",
-      "Improved operational efficiency by developing standardized deployment patterns, automation frameworks, and reusable infrastructure components."
-    ],
-    dateRange: "February 2023 - April 2026"
+    dateRange: "February 2023 - Present"
   },
   {
     name: "ADP",
