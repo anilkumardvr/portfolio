@@ -90,8 +90,8 @@ export default function WorkPermit() {
         </div>
 
         <p className="note">
-          Open to DevOps, Cloud Engineering, Platform Engineering, SRE, and Infrastructure
-          Automation opportunities across Canada.
+          Open to Full-Stack Development (Angular / .NET), DevOps, Cloud and Platform Engineering
+          opportunities across Canada, remote or hybrid.
         </p>
       </div>
     </div>

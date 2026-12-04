@@ -102,7 +102,7 @@ const CertificationsBody: React.FC<CertificationsBodyProps> = ({ certifications 
       <div className="cert-page-header">
         <div className="cert-page-bar" />
         <h2 className="cert-page-title">Certifications &amp; Credentials</h2>
-        <p className="cert-page-sub">Professional certifications and continuous learning in cloud &amp; DevOps</p>
+        <p className="cert-page-sub">Professional certifications and continuous learning in web development, cloud &amp; DevOps</p>
       </div>
 
       <div className="cert-stats-row" ref={statsRef}>
