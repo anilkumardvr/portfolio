@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/portfolio/static/css/main.dbdfcbd2.css",
-    "main.js": "/portfolio/static/js/main.a46313e3.js",
+    "main.js": "/portfolio/static/js/main.01705a0c.js",
     "static/js/453.b0cd7502.chunk.js": "/portfolio/static/js/453.b0cd7502.chunk.js",
     "static/media/Kiki_deliveryservice.mp3": "/portfolio/static/media/Kiki_deliveryservice.d2f4f114575c0e8df940.mp3",
     "static/media/anil.jpeg": "/portfolio/static/media/anil.0eed916f789acfdef595.jpeg",
@@ -12,11 +12,11 @@
     "static/media/grey.png": "/portfolio/static/media/grey.32a9d8dc64ca06d6c502.png",
     "index.html": "/portfolio/index.html",
     "main.dbdfcbd2.css.map": "/portfolio/static/css/main.dbdfcbd2.css.map",
-    "main.a46313e3.js.map": "/portfolio/static/js/main.a46313e3.js.map",
+    "main.01705a0c.js.map": "/portfolio/static/js/main.01705a0c.js.map",
     "453.b0cd7502.chunk.js.map": "/portfolio/static/js/453.b0cd7502.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.dbdfcbd2.css",
-    "static/js/main.a46313e3.js"
+    "static/js/main.01705a0c.js"
   ]
 }
