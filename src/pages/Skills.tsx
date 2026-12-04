@@ -2,8 +2,8 @@ import React, { useEffect, useRef, useState } from 'react';
 import './Skills.css';
 import { getSkills } from '../queries/getSkills';
 
-import { FaReact, FaNodeJs, FaAws, FaDocker, FaGitAlt, FaJava, FaGithub, FaJenkins, FaCloud, FaShieldAlt, FaServer, FaTerminal, FaBrain, FaCode, FaChartLine } from 'react-icons/fa';
-import { SiRubyonrails, SiTypescript, SiPostgresql, SiMysql, SiKubernetes, SiGooglecloud, SiSpringboot, SiPhp, SiNetlify, SiHeroku, SiHtml5, SiCss3, SiRabbitmq, SiImessage, SiTerraform, SiArgo } from 'react-icons/si';
+import { FaReact, FaNodeJs, FaAws, FaDocker, FaGitAlt, FaJava, FaGithub, FaJenkins, FaCloud, FaShieldAlt, FaServer, FaTerminal, FaBrain, FaCode, FaChartLine, FaMicrosoft, FaUniversalAccess } from 'react-icons/fa';
+import { SiRubyonrails, SiTypescript, SiPostgresql, SiMysql, SiKubernetes, SiGooglecloud, SiSpringboot, SiPhp, SiNetlify, SiHeroku, SiHtml5, SiCss3, SiRabbitmq, SiImessage, SiTerraform, SiArgo, SiAngular, SiVuedotjs } from 'react-icons/si';
 import { Skill } from '../types';
 
 const iconMap: { [key: string]: JSX.Element } = {
@@ -35,6 +35,11 @@ const iconMap: { [key: string]: JSX.Element } = {
   FaChartLine: <FaChartLine />,
   SiTerraform: <SiTerraform />,
   SiArgo: <SiArgo />,
+  SiAngular: <SiAngular />,
+  SiVuedotjs: <SiVuedotjs />,
+  SiHtml5: <SiHtml5 />,
+  FaMicrosoft: <FaMicrosoft />,
+  FaUniversalAccess: <FaUniversalAccess />,
 };
 
 function useInView(threshold = 0.15) {
