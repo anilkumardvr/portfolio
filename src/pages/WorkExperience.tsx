@@ -89,7 +89,7 @@ const WorkExperience: React.FC = () => {
       <div ref={headerRef} className={`nf-header ${headerInView ? 'nf-header--visible' : ''}`}>
         <div className="nf-header-eyebrow">CAREER TIMELINE</div>
         <h1 className="nf-header-title">Work Experience and Education</h1>
-        <p className="nf-header-sub">8+ Years of IT Experience - Senior DevOps and Cloud Engineer</p>
+        <p className="nf-header-sub">8+ Years of IT Experience - Full-Stack Developer (Angular / .NET) and DevOps Engineer</p>
         <a href="https://linkedin.com/in/anilkumardevandla" target="_blank" rel="noopener noreferrer" className="nf-linkedin-btn">
           <FaLinkedin />View LinkedIn Profile
         </a>
