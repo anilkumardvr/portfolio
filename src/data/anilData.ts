@@ -40,61 +40,61 @@ export const anilTimeline = [
     name: "LTIMindtree",
     websiteUrl: "https://www.ltimindtree.com",
     timelineType: "work",
-    title: "Senior DevOps Engineer",
-    techStack: "Angular, TypeScript, C# .NET Core, GKE, AKS, Kubernetes, GitHub Actions, Azure DevOps, Jenkins, ArgoCD, Terraform, Helm, RabbitMQ, ActiveMQ Artemis, Couchbase, MinIO, Memcached, Prometheus, Grafana, Azure Monitor, Log Analytics, Azure Key Vault, Workload Identity, Elasticsearch, Velero, Python, Bash",
+    title: "Senior Software Engineer",
+    techStack: "Angular, TypeScript, React, JavaScript, HTML5, CSS3, C# .NET Core, REST APIs, Web Components, Python, GitHub Actions, Azure DevOps, Jenkins, Docker, Veracode, OAuth 2.0, SSO",
     summaryPoints: [
-      "Build internal web tools for engineering teams alongside platform work: Angular/TypeScript front ends backed by C# .NET Core REST APIs, delivered through the same CI/CD pipelines.",
+      "Developed and maintained scalable, modular web applications using React.js, TypeScript, JavaScript, HTML5 and CSS3, implementing reusable UI components, responsive interfaces and single-page application architecture.",
+      "Build internal web tools for engineering teams: Angular/TypeScript front ends backed by C# .NET Core REST APIs, delivered through the same CI/CD pipelines.",
       "Built dashboards and deployment portals in Angular and TypeScript with C# .NET Core APIs, giving development teams self-service views of environments, releases and pipeline status.",
-      "Supported application modernization by migrating VM-based workloads to Kubernetes, and implemented backup, restore and disaster recovery with Velero.",
-      "Designed and managed GKE (GCP) clusters for containerized applications including node pools, autoscaling, networking, and workload distribution.",
-      "Led Kubernetes migration and modernization initiatives deploying enterprise applications and middleware to Azure Kubernetes Service (AKS).",
-      "Designed and maintained CI/CD pipelines using GitHub Actions, Jenkins, and Azure DevOps to automate build, test, security scanning, and deployment workflows.",
-      "Created and maintained Infrastructure as Code (IaC) using Terraform with reusable modules for Kubernetes clusters, networking, storage, and identity management.",
-      "Deployed and administered highly available distributed systems: RabbitMQ, ActiveMQ Artemis, Couchbase, MinIO, and Memcached on Kubernetes.",
-      "Implemented secure cloud-native architectures using Azure Key Vault, Kubernetes Workload Identity, and Secrets Store CSI Driver.",
-      "Configured Gateway API resources, health checks, routing policies, and secure ingress patterns for enterprise workloads.",
-      "Built observability solutions using Prometheus, Grafana, Azure Monitor, and Log Analytics to improve system visibility and incident response.",
-      "Implemented GitOps deployment patterns using ArgoCD and Helm for standardized, repeatable application delivery across environments.",
-      "Developed reusable Terraform modules, Helm charts, GitHub workflow templates, and operational runbooks to improve engineering velocity.",
-      "Automated environment provisioning across development, testing, and production using Bash and Python scripts integrated into CI/CD workflows.",
-      "Performed root cause analysis, Kubernetes troubleshooting (networking, storage, pod scheduling), and preventive improvements to increase platform reliability.",
-      "Collaborated with development teams supporting applications built in Node.js, TypeScript, and Golang.",
-      "Leveraged AI-assisted engineering tools (GitHub Copilot) to accelerate automation, troubleshooting, and documentation workflows."
+      "Designed and integrated application components using REST APIs, JSON, XML, DOM and Web Components, supporting secure client-server communication, backend service integration and performance optimization.",
+      "Developed reusable automation and software delivery workflows using Python, Git, GitHub Actions, Azure DevOps, Jenkins and Docker, integrating Veracode security scans, automated testing, code validation and controlled releases.",
+      "Implemented web application security using SSO, OAuth 2.0, RBAC, SSL/TLS and secure API integration, supporting authentication, authorization, vulnerability remediation and enterprise security standards.",
+      "Collaborated with development, UX, QA and architecture teams on UI design, code reviews, debugging, refactoring, performance optimization and technical documentation, using AI-assisted development tools to improve code quality."
     ],
-    dateRange: "February 2023 - Present"
+    dateRange: "September 2023 - Present"
+  },
+  {
+    name: "Mastercard",
+    websiteUrl: "https://www.mastercard.com",
+    timelineType: "work",
+    title: "Azure Cloud Infrastructure Engineer",
+    techStack: "Azure, Azure DevOps, .NET, Python, AKS, Kubernetes, Docker, Helm, Calico, ACR, Terraform, Ansible, PowerShell, Azure SQL, Data Factory, Databricks, MongoDB, Cassandra, ELK, Nagios",
+    summaryPoints: [
+      "Configured and deployed Azure services including Virtual Networks, subnets, Azure SQL, Data Factory, Databricks, HDInsight and Stream Analytics for high-availability data and application workflows, with Log Analytics monitoring and Key Vault secrets.",
+      "Built and maintained CI/CD pipelines for .NET and Python applications in Azure DevOps, integrating GitHub, Azure Repos and Azure Artifacts, and supported UAT, automated and manual testing through Azure DevOps Test Plans.",
+      "Engineered and deployed containerized microservices on Docker and AKS with Helm charts, manifests and ConfigMaps; automated deployments, scaling and versioning across namespaces, with Calico networking and ACR / Docker Hub registries.",
+      "Developed Ansible playbooks and roles with Ansible Vault and Tower, and automated Kubernetes cluster provisioning and microservice deployments with Terraform and Ansible.",
+      "Scripted automation and monitoring in PowerShell and Python (Bitbucket hooks, agent log collection, diagnostics); worked with MongoDB and Cassandra, and used Nagios and ELK for monitoring on Linux/RedHat."
+    ],
+    dateRange: "February 2021 - August 2023"
   },
   {
     name: "ADP",
     websiteUrl: "https://www.adp.com",
     timelineType: "work",
-    title: "Infrastructure Engineer",
-    techStack: "C#, ASP.NET MVC, .NET Core, Angular, Linux (RHEL, Ubuntu), Windows Server, IIS, Cloud Storage, Monitoring, Backup Automation, CI/CD, Bash, Python",
+    title: "DevOps Engineer / Azure Engineer",
+    techStack: "C#, ASP.NET MVC, .NET Core, Angular, IIS, Azure, ARM, PowerShell, Azure AD, Jenkins, Terraform, Ansible, AKS, Helm",
     summaryPoints: [
       "Developed and maintained internal ASP.NET MVC / .NET Core tools and Angular screens alongside infrastructure duties, and hosted them on IIS.",
-      "Administered Linux servers (RHEL and Ubuntu), including user management, package management, system hardening, and troubleshooting.",
-      "Managed Windows Server environments, including IIS hosting, services, and application deployments.",
-      "Troubleshot Linux/Unix servers and application infrastructure, resolving system issues and improving platform stability.",
-      "Provided hands-on support for cloud storage, backup automation, and efficient use of object storage solutions.",
-      "Monitored web and mobile applications, maintaining system performance and uptime for production environments.",
-      "Performed root cause analysis, infrastructure optimization, and preventive improvements to increase platform reliability.",
-      "Collaborated with development, QA, and infrastructure teams to build scalable, secure solutions.",
-      "Collaborated with cross-functional teams to improve operational efficiency, documentation, and knowledge transfer."
+      "Migrated legacy Azure infrastructure from classic (v1) to ARM (v2) with PowerShell for repeatable deployments; configured DNS, Traffic Manager, web apps, application gateways and Application Insights.",
+      "Implemented RBAC with Azure AD for least-privilege access, set up Azure Site Recovery and Backup Vaults, and migrated on-prem servers to Azure VMs with availability sets.",
+      "Built and managed Jenkins CI/CD pipelines across Windows and Linux, and automated infrastructure provisioning with Terraform and Ansible.",
+      "Deployed Kubernetes clusters with Helm and implemented zero-downtime blue/green deployments using AKS and Terraform modules."
     ],
-    dateRange: "October 2019 - February 2023"
+    dateRange: "October 2019 - February 2021"
   },
   {
     name: "Gemini Consulting",
     websiteUrl: "",
     timelineType: "work",
-    title: "Infrastructure Engineer",
-    techStack: "JavaScript, HTML5, CSS3, C#, Linux, Unix, AWS (EC2, Auto Scaling, Load Balancers), Nagios, Bash",
+    title: "Software Engineer",
+    techStack: "JavaScript, HTML5, CSS3, C#, AWS (EC2, ELB, Route 53, RDS, S3), Jenkins, Git, Maven, Python, Bash, Linux, WebLogic, Nagios",
     summaryPoints: [
       "Built web pages and small C# utilities for internal monitoring and reporting alongside server administration.",
-      "Administered Linux and Unix servers, performing installation, configuration, and ongoing monitoring.",
-      "Configured Nagios monitoring and alerting for infrastructure performance management.",
-      "Implemented AWS infrastructure solutions including EC2, Auto Scaling, and Load Balancers.",
-      "Maintained system security using firewall configurations and compliance monitoring tools.",
-      "Collaborated with cross-functional teams and communicated project updates to stakeholders to ensure successful delivery."
+      "Designed and deployed highly available AWS infrastructure using EC2, Auto Scaling, ELB, Route 53 and AMIs, with disaster recovery via RDS snapshots and S3.",
+      "Automated CI/CD workflows with Jenkins, Git, Maven and Nexus, including GitHub and JIRA webhook triggers and scheduled nightly builds.",
+      "Migrated on-prem databases to AWS RDS with multi-AZ replication, and monitored activity with CloudTrail and CloudWatch alerts.",
+      "Administered RedHat and CentOS servers, set up and tuned WebLogic Server, and implemented Nagios monitoring."
     ],
     dateRange: "December 2017 - October 2019"
   },
