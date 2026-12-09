@@ -5,14 +5,14 @@ import portrait from './images/anil.jpeg';
 import { useNavigate } from 'react-router-dom';
 
 /**
- * "THE SERIES" opening:
- * black → studio card → ANIL → THE SERIES → portrait → role → ▶ PLAY
+ * Title-sequence opening:
+ * black → studio card → ANIL → ENGINEERING CHRONICLES → portrait → role → PLAY
  * Edit the text below to change the opening.
  */
 const OPENING = {
   originalLabel: 'A DEVANDLA ORIGINAL',
   firstName: 'ANIL',
-  seriesTag: 'THE SERIES',
+  seriesTag: 'ENGINEERING CHRONICLES',
   tagline: ['Full-Stack Developer (Angular • .NET)', 'DevOps & Cloud', 'Azure • Kubernetes'],
   portraitAlt: 'Portrait of Anil Kumar Devandla',
 };
@@ -21,7 +21,7 @@ const OPENING = {
 const TIMELINE = [
   { at: 300, beat: 1 }, // studio card
   { at: 1900, beat: 2 }, // name
-  { at: 2700, beat: 3 }, // THE SERIES
+  { at: 2700, beat: 3 }, // series tag
   { at: 3400, beat: 4 }, // portrait
   { at: 4300, beat: 5 }, // role
   { at: 5000, beat: 6 }, // play button
@@ -109,7 +109,17 @@ const NetflixTitle: React.FC = () => {
             onClick={handleDone}
             tabIndex={beat >= 6 ? 0 : -1}
           >
-            <span className="series-play-icon">▶</span> PLAY
+            <svg
+              className="series-play-icon"
+              viewBox="0 0 24 24"
+              width="18"
+              height="18"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <path d="M7 4.5v15a1 1 0 0 0 1.52.85l12-7.5a1 1 0 0 0 0-1.7l-12-7.5A1 1 0 0 0 7 4.5z" fill="currentColor" />
+            </svg>
+            PLAY
           </button>
         </div>
       </div>

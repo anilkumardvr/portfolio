@@ -1,6 +1,6 @@
 /* ════════════════════════════════════════════════════════════
-   "THE SERIES" opening
-   black → studio card → ANIL → THE SERIES → portrait → role → ▶ PLAY
+   Title-sequence opening
+   black → studio card → ANIL → ENGINEERING CHRONICLES → portrait → role → PLAY
    ════════════════════════════════════════════════════════════ */
 
 .series-opening {
@@ -167,6 +167,8 @@
 
 .series-tag {
   margin: 0;
+  padding: 0 1rem;
+  text-align: center;
   color: var(--crimson-2);
   font-family: 'Helvetica Neue', Arial, sans-serif;
   font-size: 0.875rem;
@@ -178,7 +180,7 @@
 }
 .series-tag.is-on {
   opacity: 1;
-  letter-spacing: 0.7em;
+  letter-spacing: 0.35em;
 }
 .series-tag.is-on.is-raised {
   transform: translateY(-30vh);
@@ -248,7 +250,10 @@
   transform: scale(1.04);
 }
 .series-play-icon {
-  font-size: 1.125rem;
+  display: block;
+  flex-shrink: 0;
+  width: 1.125rem;
+  height: 1.125rem;
   transition: transform 0.2s ease;
 }
 .series-play:hover .series-play-icon {
@@ -281,6 +286,7 @@
 @media (min-width: 640px) {
   .series-studio p { font-size: 0.875rem; }
   .series-tag { font-size: 1.125rem; }
+  .series-tag.is-on { letter-spacing: 0.7em; }
   .series-role { font-size: 0.875rem; letter-spacing: 0.4em; }
 }
 
