@@ -13,7 +13,7 @@ const OPENING = {
   originalLabel: 'A DEVANDLA ORIGINAL',
   firstName: 'ANIL',
   seriesTag: 'ENGINEERING CHRONICLES',
-  tagline: ['Full-Stack Developer (Angular • .NET)', 'DevOps & Cloud', 'Azure • Kubernetes'],
+  tagline: ['Senior Cloud & DevOps Engineer', 'Kubernetes & AKS', 'Azure • AWS • Terraform'],
   portraitAlt: 'Portrait of Anil Kumar Devandla',
 };
 

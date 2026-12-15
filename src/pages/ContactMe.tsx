@@ -36,7 +36,7 @@ const ContactMe: React.FC = () => {
         {/* Name + role */}
         <div className="contact-bar" />
         <h1>Anil Kumar Devandla</h1>
-        <p className="contact-role">Full-Stack Developer | Angular | TypeScript | C# .NET Core | DevOps | Azure</p>
+        <p className="contact-role">Senior Cloud & DevOps Engineer | Kubernetes & AKS | Azure | AWS | Terraform</p>
 
         {/* Action links */}
         <div className="contact-actions">
@@ -62,7 +62,7 @@ const ContactMe: React.FC = () => {
 
         <p className="coffee-line">
           <FaCoffee className="coffee-icon" />
-          Always open to discussing full-stack (Angular / .NET), DevOps and cloud roles.
+          Always open to discussing DevOps, cloud, platform engineering and SRE roles.
         </p>
       </div>
     </div>
